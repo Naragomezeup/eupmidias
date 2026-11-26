@@ -66,6 +66,7 @@ Guia para qualquer conversa do Claude no projeto "ESPECIFICAÇÕES TECNICAS EUP"
 - Categorias (`cat`): display, video, audio, native, streaming, google, social, push, ai. Categoria nova: incluir em `categories` com nome nos três idiomas.
 - `order` define a posição na biblioteca; reordenar os demais se necessário.
 - E-mail que não deve aparecer direto na página: usar `{{email:BASE64}}` (vira botão "Mostrar e-mail"; nos PDFs aparece por extenso).
+- Especificações gerais e pendências que valem só para alguns formatos: incluir `"appliesTo": ["id-do-formato"]` no grupo de `general` ou no item de `pending` (ex.: Netflix — regras de vídeo só no Vídeo, regras de Pause Ads só no Pause Ads). Sem `appliesTo`, valem para todos os formatos da mídia.
 - `access`: tutorial "Como dar acesso à E/UP" (usado em Meta e TikTok).
 
 ## Regras da E/UP (obrigatórias)

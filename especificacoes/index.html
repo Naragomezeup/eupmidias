@@ -456,9 +456,9 @@ function renderDetail(id){
     </div>
   </section>
   ${m.formats.length>1 ? `<div class="tabs" role="group" aria-label="${L().formats}"><button type="button" data-tab="all" aria-pressed="${tab==='all'}">${L().allFormats}</button>${m.formats.map(f=>`<button type="button" data-tab="${f.id}" aria-pressed="${tab===f.id}">${esc(tr(f.name))}</button>`).join('')}</div>` : '<div style="height:18px"></div>'}
-  ${(m.pending && m.pending.length) ? `<div class="block warn"><h2>${L().pending}</h2><ul>${m.pending.map(p=>`<li>${txt(p)}</li>`).join('')}</ul></div>` : ''}
+  ${pendFor(m, fmts.map(f=>f.id)).length ? `<div class="block warn"><h2>${L().pending}</h2><ul>${pendFor(m, fmts.map(f=>f.id)).map(p=>`<li>${txt(p)}</li>`).join('')}</ul></div>` : ''}
   ${fmts.map(f=>`<article class="fmt" id="f-${f.id}"><header><h2>${esc(tr(f.name))}</h2><label class="check"><input type="checkbox" data-selfmt="${m.id}|${f.id}" ${isSel(m.id,f.id)?'checked':''}> ${L().includeFmt}</label></header>${f.intro?`<p class="intro">${txt(f.intro)}</p>`:''}${specTable(f)}</article>`).join('')}
-  ${(m.general && m.general.length) ? `<section class="block"><h2>${L().general}</h2>${m.general.map(g=>`${norm(tr(g.title))===norm(L().general)?'':`<h3>${txt(g.title)}</h3>`}<ul>${g.items.map(i=>`<li>${txt(i)}</li>`).join('')}</ul>`).join('')}</section>` : ''}
+  ${gensFor(m, fmts.map(f=>f.id)).length ? `<section class="block"><h2>${L().general}</h2>${gensFor(m, fmts.map(f=>f.id)).map(g=>`${norm(tr(g.title))===norm(L().general)?'':`<h3>${txt(g.title)}</h3>`}<ul>${g.items.map(i=>`<li>${txt(i)}</li>`).join('')}</ul>`).join('')}</section>` : ''}
   ${m.access ? accessHtml(m.access) : ''}
   ${(m.deadlines && m.deadlines.length) ? `<section class="block"><h2>${L().deadlines}</h2><ul>${m.deadlines.map(i=>`<li>${txt(i)}</li>`).join('')}</ul></section>` : ''}
   ${(m.notes && m.notes.length) ? `<section class="block"><h2>${L().notes}</h2><ul>${m.notes.map(i=>`<li>${txt(i)}</li>`).join('')}</ul></section>` : ''}
@@ -472,6 +472,8 @@ function accessHtml(a){
     ${a.groups.map(g=>`<h3>${txt(g.title)}</h3><ul>${g.items.map(i=>`<li>${txt(i)}</li>`).join('')}</ul>`).join('')}
     ${(a.links&&a.links.length)?`<h3>${L().links}</h3><ul>${a.links.map(l=>`<li><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(tr(l.label))} ↗</a></li>`).join('')}</ul>`:''}</section>`;
 }
+function pendFor(m, ids){ return (m.pending||[]).filter(p => !p.appliesTo || p.appliesTo.some(id => ids.includes(id))); }
+function gensFor(m, ids){ return (m.general||[]).filter(g => !g.appliesTo || g.appliesTo.some(id => ids.includes(id))); }
 /* ───────── render: campanha ───────── */
 function renderCampaign(){
   const ids = Object.keys(S.sel).filter(id => rec(id) && rec(id).active!==false).sort((a,b)=>(rec(a).media.order||99)-(rec(b).media.order||99));
@@ -561,7 +563,8 @@ function buildPdf({ items, lang, cover }){
   }
   function renderMedia(r, fids){
     const m = r.media; const startPage = mediaHeader(r);
-    if (m.pending && m.pending.length){ const lines = m.pending.map(p=>t(p)); doc.setFontSize(8.8); const ls = lines.flatMap(s=>doc.splitTextToSize(s, CW-24)); const h = ls.length*11.5 + 30; ensure(h); setC(C.warn,'fill'); doc.roundedRect(M, y, CW, h, 6, 6, 'F'); doc.setFont('helvetica','bold'); setC(C.warnInk); doc.text(pdfSafe(T.pending), M+12, y+16); doc.setFont('helvetica','normal'); ls.forEach((l,i)=>doc.text(l, M+12, y+30+i*11.5)); y += h + 10; }
+    const pends = pendFor(m, fids);
+    if (pends.length){ const lines = pends.map(p=>t(p)); doc.setFontSize(8.8); const ls = lines.flatMap(s=>doc.splitTextToSize(s, CW-24)); const h = ls.length*11.5 + 30; ensure(h); setC(C.warn,'fill'); doc.roundedRect(M, y, CW, h, 6, 6, 'F'); doc.setFont('helvetica','bold'); setC(C.warnInk); doc.text(pdfSafe(T.pending), M+12, y+16); doc.setFont('helvetica','normal'); ls.forEach((l,i)=>doc.text(l, M+12, y+30+i*11.5)); y += h + 10; }
     m.formats.filter(f => fids.includes(f.id)).forEach(f => {
       ensure(f.intro ? 125 : 105);
       doc.setFont('helvetica','bold'); doc.setFontSize(12.5); setC(C.magenta); doc.text(pdfSafe(tr(f.name, lang)), M, y + 11); y += 18;
@@ -573,8 +576,9 @@ function buildPdf({ items, lang, cover }){
       y += 6;
     });
     const sect = (title, arr) => { if (!arr || !arr.length) return; ensure(40); doc.setFont('helvetica','bold'); doc.setFontSize(11); setC(C.ink); doc.text(pdfSafe(title), M, y + 10); y += 18; bullets(arr.map(x=>tr(x, lang))); };
-    if (m.general && m.general.length){ ensure(80); doc.setFont('helvetica','bold'); doc.setFontSize(11); setC(C.ink); doc.text(pdfSafe(T.general), M, y + 10); y += 18;
-      m.general.forEach(g => { ensure(60); if (norm(tr(g.title, lang)) !== norm(T.general)){ doc.setFont('helvetica','bold'); doc.setFontSize(9.5); setC(C.magenta); doc.text(pdfSafe(tr(g.title, lang)), M, y + 8); y += 14; } bullets(g.items.map(i=>tr(i, lang))); }); }
+    const gens = gensFor(m, fids);
+    if (gens.length){ ensure(80); doc.setFont('helvetica','bold'); doc.setFontSize(11); setC(C.ink); doc.text(pdfSafe(T.general), M, y + 10); y += 18;
+      gens.forEach(g => { ensure(60); if (norm(tr(g.title, lang)) !== norm(T.general)){ doc.setFont('helvetica','bold'); doc.setFontSize(9.5); setC(C.magenta); doc.text(pdfSafe(tr(g.title, lang)), M, y + 8); y += 14; } bullets(g.items.map(i=>tr(i, lang))); }); }
     if (m.access){ const a = m.access; ensure(80); doc.setFont('helvetica','bold'); doc.setFontSize(11); setC(C.ink); doc.text(pdfSafe(tr(a.title, lang)), M, y + 10); y += 18;
       if (a.intro) para(tr(a.intro, lang), { size:8.8, color:C.muted, style:'italic', gap:6 });
       (a.pending||[]).forEach(p => para(tr(p, lang), { size:8.6, color:C.warnInk, style:'bold', gap:6 }));

@@ -1,7 +1,7 @@
 {
  "library": {
   "version": "1.1",
-  "updated": "2026-11-18"
+  "updated": "2026-11-26"
  },
  "categories": [
   {
@@ -1940,11 +1940,11 @@
     "es": "Netflix"
    },
    "tagline": {
-    "pt": "Vídeo para streaming premium",
-    "en": "Premium streaming video",
-    "es": "Video para streaming premium"
+    "pt": "Vídeo e Pause Ads para streaming premium",
+    "en": "Video and Pause Ads for premium streaming",
+    "es": "Video y Pause Ads para streaming premium"
    },
-   "keywords": "netflix netflix ads streaming ctv",
+   "keywords": "netflix netflix ads streaming ctv pause ads pause ad anuncio de pausa",
    "source": {
     "pt": "Apresentação master E/UP — Especificações Técnicas (12/11/2026), p. 18–21",
     "en": "E/UP master deck — Technical Specifications (12/11/2026), p. 18–21",
@@ -2037,6 +2037,114 @@
        }
       ]
      ]
+    },
+    {
+     "id": "netflix-pause-image",
+     "name": {
+      "pt": "Pause Ads (imagem)",
+      "en": "Pause Ads (image)",
+      "es": "Pause Ads (imagen)"
+     },
+     "intro": {
+      "pt": "Disponível somente para compras diretas.",
+      "en": "Available for direct buys only.",
+      "es": "Disponible solo para compras directas."
+     },
+     "specs": [
+      [
+       {
+        "pt": "Formato do arquivo",
+        "en": "File format",
+        "es": "Formato del archivo"
+       },
+       {
+        "pt": "PSD com fundo transparente e PNG",
+        "en": "PSD with transparent background and PNG",
+        "es": "PSD con fondo transparente y PNG"
+       }
+      ],
+      [
+       {
+        "pt": "Dimensões recomendadas",
+        "en": "Recommended dimensions",
+        "es": "Dimensiones recomendadas"
+       },
+       {
+        "pt": "2592 × 2160 a 72dpi",
+        "en": "2592 × 2160 at 72dpi",
+        "es": "2592 × 2160 a 72dpi"
+       }
+      ],
+      [
+       {
+        "pt": "Dimensões mínimas",
+        "en": "Minimum dimensions",
+        "es": "Dimensiones mínimas"
+       },
+       "1728 × 1440"
+      ],
+      [
+       {
+        "pt": "Cor do fundo",
+        "en": "Background color",
+        "es": "Color de fondo"
+       },
+       {
+        "pt": "O gradiente deve funcionar como plano de fundo e não representa a marca. Cores escuras são aceitas, mas cores claras não. A taxa de contraste da cor de gradiente com o texto branco sobreposto deve ser superior a 3:1.",
+        "en": "The gradient works as the background and does not represent the brand. Dark colors are accepted, light colors are not. The contrast ratio between the gradient color and the overlaid white text must be greater than 3:1.",
+        "es": "El degradado funciona como fondo y no representa la marca. Se aceptan colores oscuros, pero no claros. La relación de contraste entre el color del degradado y el texto blanco superpuesto debe ser superior a 3:1."
+       }
+      ],
+      [
+       {
+        "pt": "URL",
+        "en": "URL",
+        "es": "URL"
+       },
+       {
+        "pt": "Entregar uma URL sem rastreadores. A Netflix revisa a URL conforme suas políticas e fornece uma URL de redirecionamento alinhada às políticas de rastreamento de dados.",
+        "en": "Deliver a URL without trackers. Netflix reviews the URL against its policies and provides a redirect URL aligned with its data-tracking policies.",
+        "es": "Entregar una URL sin rastreadores. Netflix revisa la URL según sus políticas y proporciona una URL de redirección alineada con sus políticas de seguimiento de datos."
+       }
+      ],
+      [
+       {
+        "pt": "Verificação de impressões",
+        "en": "Impression verification",
+        "es": "Verificación de impresiones"
+       },
+       {
+        "pt": "Rastreamentos Integral Ad Science (IAS) e DoubleVerify (DV) aceitos mundialmente para visualização e mensuração de fraudes. No momento, não há compatibilidade entre VAST e Direct IO. Tags de bloqueio não são aceitas.",
+        "en": "Integral Ad Science (IAS) and DoubleVerify (DV) tracking accepted worldwide for viewability and fraud measurement. VAST is currently not compatible with Direct IO. Blocking tags are not accepted.",
+        "es": "Seguimientos de Integral Ad Science (IAS) y DoubleVerify (DV) aceptados mundialmente para visibilidad y medición de fraude. Actualmente no hay compatibilidad entre VAST y Direct IO. No se aceptan tags de bloqueo."
+       }
+      ]
+     ],
+     "links": [
+      {
+       "label": {
+        "pt": "Modelo de PSD para Photoshop (Netflix)",
+        "en": "Photoshop PSD template (Netflix)",
+        "es": "Plantilla PSD para Photoshop (Netflix)"
+       },
+       "url": "https://www.dropbox.com/scl/fi/58rxrv47xv1man25pxxbh/Netflix-Pause-Ad-Template-2026.psd?rlkey=3jz3f3cttpjd4aeetpkni0grw&st=qu1y2uwl&e=4&dl=0"
+      },
+      {
+       "label": {
+        "pt": "Netflix Ads — Especificações criativas",
+        "en": "Netflix Ads — Creative specs",
+        "es": "Netflix Ads — Especificaciones creativas"
+       },
+       "url": "https://advertising.netflix.com/pt-br/creative-specs"
+      }
+     ],
+     "notes": [
+      {
+       "pt": "Fonte: Netflix Ads — Especificações criativas, Pause Ads, consultado em 26/11/2026.",
+       "en": "Source: Netflix Ads — Creative specs, Pause Ads, accessed 11/26/2026.",
+       "es": "Fuente: Netflix Ads — Especificaciones creativas, Pause Ads, consultado el 26/11/2026."
+      }
+     ]
     }
    ],
    "general": [
@@ -2092,6 +2200,9 @@
        "en": "Image quality: the ad creative must have enough bitrate so that encoding artifacts are not visible. The ad may run on large screens next to premium content, so comparable quality is important.",
        "es": "Calidad de imagen: el creativo debe tener bitrate suficiente para que los artefactos de codificación no sean visibles. El anuncio puede mostrarse en pantallas grandes junto a contenido premium, por eso es importante una calidad comparable."
       }
+     ],
+     "appliesTo": [
+      "netflix-video"
      ]
     },
     {
@@ -2116,6 +2227,9 @@
        "en": "Many TV devices have an “Overscan” setting that may slightly zoom the screen and crop part of the content. As this is a device setting, the Netflix app has no knowledge or control over it. Keep any important UI inside the safe zone.",
        "es": "Muchos televisores tienen una configuración llamada “Overscan”, que puede ampliar ligeramente la imagen y cortar parte del contenido. Como es una configuración del dispositivo, la app de Netflix no la conoce ni controla. Se sugiere mantener cualquier elemento importante dentro de la zona segura."
       }
+     ],
+     "appliesTo": [
+      "netflix-video"
      ]
     },
     {
@@ -2165,6 +2279,88 @@
        "en": "The ad creative may not contain pixels or cookies, nor collect or attempt to collect data from Netflix or its members.",
        "es": "El creativo no puede contener píxeles ni cookies, ni recopilar o intentar recopilar datos de Netflix o de sus miembros."
       }
+     ],
+     "appliesTo": [
+      "netflix-video"
+     ]
+    },
+    {
+     "title": {
+      "pt": "Margem de segurança — Pause Ads",
+      "en": "Safe zone — Pause Ads",
+      "es": "Margen de seguridad — Pause Ads"
+     },
+     "items": [
+      {
+       "pt": "Os layouts equilibram um gradiente à esquerda e elementos de interface à direita. Posicione todo o conteúdo crítico (logotipos, produtos, rostos e mensagens) na zona de segurança: a área central entre o gradiente à esquerda e a interface à direita, do centro até a parte à esquerda do centro.",
+       "en": "Layouts balance a gradient overlay on the left and interface elements on the right. Place all critical content (logos, products, faces and messages) in the safe zone: the central area between the left gradient and the right interface, from the center to left of center.",
+       "es": "Los layouts equilibran un degradado a la izquierda y elementos de interfaz a la derecha. Ubique todo el contenido crítico (logotipos, productos, rostros y mensajes) en la zona de seguridad: el área central entre el degradado a la izquierda y la interfaz a la derecha, del centro hacia la izquierda del centro."
+      },
+      {
+       "pt": "Evite conteúdo essencial nos 30 a 35% à direita (espaço reservado para elementos da interface).",
+       "en": "Avoid essential content in the right 30 to 35% (reserved for interface elements).",
+       "es": "Evite contenido esencial en el 30 a 35% de la derecha (espacio reservado para elementos de la interfaz)."
+      },
+      {
+       "pt": "Evite conteúdo essencial na extremidade esquerda, onde o gradiente pode reduzir o contraste, e nas bordas esquerda e direita.",
+       "en": "Avoid essential content at the far left, where the gradient may reduce contrast, and at the left and right edges.",
+       "es": "Evite contenido esencial en el extremo izquierdo, donde el degradado puede reducir el contraste, y en los bordes izquierdo y derecho."
+      },
+      {
+       "pt": "Prefira um ponto focal levemente à esquerda do centro e use as extremidades direita e esquerda apenas para preenchimento visual.",
+       "en": "Prefer a focal point slightly left of center and use the far right and left only as visual fill.",
+       "es": "Prefiera un punto focal ligeramente a la izquierda del centro y use los extremos derecho e izquierdo solo como relleno visual."
+      }
+     ],
+     "appliesTo": [
+      "netflix-pause-image"
+     ]
+    },
+    {
+     "title": {
+      "pt": "Melhores práticas e diretrizes — Pause Ads",
+      "en": "Best practices and guidelines — Pause Ads",
+      "es": "Mejores prácticas y directrices — Pause Ads"
+     },
+     "items": [
+      {
+       "pt": "As imagens não devem criar uma falsa sensação de integração ou product placement dentro do conteúdo da Netflix.",
+       "en": "Images must not create a false sense of integration or product placement within Netflix content.",
+       "es": "Las imágenes no deben crear una falsa sensación de integración o product placement dentro del contenido de Netflix."
+      },
+      {
+       "pt": "As imagens não podem incluir propriedade intelectual da Netflix nem tentar evocar conteúdos da Netflix de forma enganosa ou que cause confusão.",
+       "en": "Images may not include Netflix intellectual property or attempt to evoke Netflix content in misleading or confusing ways.",
+       "es": "Las imágenes no pueden incluir propiedad intelectual de Netflix ni intentar evocar contenidos de Netflix de forma engañosa o que genere confusión."
+      },
+      {
+       "pt": "Use apenas uma imagem como ponto de foco visual, evitando muitas imagens no criativo.",
+       "en": "Use a single image as the visual focal point, avoiding many images in the creative.",
+       "es": "Use una sola imagen como punto focal visual, evitando muchas imágenes en el creativo."
+      },
+      {
+       "pt": "As imagens não podem incluir links externos ou QR codes.",
+       "en": "Images may not include external links or QR codes.",
+       "es": "Las imágenes no pueden incluir enlaces externos ni códigos QR."
+      },
+      {
+       "pt": "A Netflix faz o redimensionamento automático para diferentes aparelhos, adiciona um QR code (se aplicável) e escolhe a cor de gradiente que melhor corresponda.",
+       "en": "Netflix automatically resizes for different devices, adds a QR code (if applicable) and chooses the best-matching gradient color.",
+       "es": "Netflix redimensiona automáticamente para distintos dispositivos, agrega un código QR (si corresponde) y elige el color de degradado que mejor combine."
+      },
+      {
+       "pt": "As imagens devem estar de acordo com as leis e regulamentações do produto ou serviço anunciado e com as Políticas de anúncios da Netflix.",
+       "en": "Images must comply with the laws and regulations governing the advertised product or service and with Netflix Advertising Policies.",
+       "es": "Las imágenes deben cumplir las leyes y regulaciones del producto o servicio anunciado y las Políticas de anuncios de Netflix."
+      },
+      {
+       "pt": "A Netflix pode avaliar as imagens, sugerir ou fazer alterações para atender às especificações do formato e recusar imagens a seu critério.",
+       "en": "Netflix may review images, suggest or make changes to meet the format specifications, and reject images at its discretion.",
+       "es": "Netflix puede evaluar las imágenes, sugerir o hacer cambios para cumplir las especificaciones del formato y rechazar imágenes a su criterio."
+      }
+     ],
+     "appliesTo": [
+      "netflix-pause-image"
      ]
     }
    ],
@@ -2172,17 +2368,25 @@
     {
      "pt": "Conformidade CALM: o valor-limite dos picos de amostra está incompleto na fonte.",
      "en": "CALM compliance: the sample peak limit value is incomplete in the source.",
-     "es": "Conformidad CALM: el valor límite de picos de muestra está incompleto en la fuente."
+     "es": "Conformidad CALM: el valor límite de picos de muestra está incompleto en la fuente.",
+     "appliesTo": [
+      "netflix-video"
+     ]
     }
    ],
-   "version": "1.0",
-   "updated": "2026-11-12",
+   "version": "1.1",
+   "updated": "2026-11-26",
    "active": true,
    "log": [
     {
      "date": "2026-11-12",
      "version": "1.0",
      "note": "Base oficial inicial (apresentação master e ficha ChatGPT Ads)"
+    },
+    {
+     "date": "2026-11-26",
+     "version": "1.1",
+     "note": "Novo formato Pause Ads (imagem), a partir da página oficial de especificações criativas da Netflix Ads; especificações gerais separadas por formato"
     }
    ]
   },
