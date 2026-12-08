@@ -1763,11 +1763,11 @@
     "es": "Spotify y Plataformas de Audio"
    },
    "tagline": {
-    "pt": "Áudio com banner companheiro obrigatório, vídeo e display",
-    "en": "Audio with required companion banner, video and display",
-    "es": "Audio con banner acompañante obligatorio, video y display"
+    "pt": "Áudio com banner companheiro obrigatório e vídeo",
+    "en": "Audio with required companion banner, and video",
+    "es": "Audio con banner acompañante obligatorio y video"
    },
-   "keywords": "spotify deezer plataformas de audio streaming de audio spotify ads display feed leaderboard",
+   "keywords": "spotify deezer plataformas de audio streaming de audio spotify ads banner companheiro feed painel de lideres",
    "source": {
     "pt": "Apresentação master E/UP — Especificações Técnicas (12/11/2026), p. 17",
     "en": "E/UP master deck — Technical Specifications (12/11/2026), p. 17",
@@ -1782,9 +1782,9 @@
       "es": "Audio + banner acompañante"
      },
      "intro": {
-      "pt": "Entrega em conjunto: o arquivo de áudio e o banner companheiro (obrigatório) formam uma única peça.",
-      "en": "Delivered together: the audio file and the companion banner (required) make up a single asset.",
-      "es": "Entrega en conjunto: el archivo de audio y el banner acompañante (obligatorio) forman una única pieza."
+      "pt": "Entrega em conjunto: o arquivo de áudio e o banner companheiro (obrigatório) formam uma única peça. O banner pode ser exibido no feed ou no painel de líderes.",
+      "en": "Delivered together: the audio file and the companion banner (required) make up a single asset. The banner can be shown in-feed or as a leaderboard.",
+      "es": "Entrega en conjunto: el archivo de audio y el banner acompañante (obligatorio) forman una única pieza. El banner puede mostrarse en el feed o en el leaderboard."
      },
      "specs": [
       [
@@ -1825,32 +1825,197 @@
       ],
       [
        {
-        "pt": "Banner companheiro (obrigatório) — Formato do arquivo",
-        "en": "Companion banner (required) — File format",
-        "es": "Banner acompañante (obligatorio) — Formato del archivo"
+        "pt": "Banner companheiro (obrigatório) — No feed: formato do arquivo",
+        "en": "Companion banner (required) — In-feed: file format",
+        "es": "Banner acompañante (obligatorio) — En el feed: formato del archivo"
        },
        {
-        "pt": "JPEG ou PNG",
-        "en": "JPEG or PNG",
-        "es": "JPEG o PNG"
+        "pt": "JPG ou PNG",
+        "en": "JPG or PNG",
+        "es": "JPG o PNG"
        }
       ],
       [
        {
-        "pt": "Banner companheiro (obrigatório) — Dimensões",
-        "en": "Companion banner (required) — Dimensions",
-        "es": "Banner acompañante (obligatorio) — Dimensiones"
+        "pt": "Banner companheiro (obrigatório) — No feed: tamanho",
+        "en": "Companion banner (required) — In-feed: size",
+        "es": "Banner acompañante (obligatorio) — En el feed: tamaño"
        },
-       "Desktop: 800×435 · Mobile: 630×920"
+       {
+        "pt": "300 x 250 ou maior",
+        "en": "300 x 250 or larger",
+        "es": "300 x 250 o mayor"
+       }
       ],
       [
        {
-        "pt": "Banner companheiro (obrigatório) — Peso",
-        "en": "Companion banner (required) — File size",
-        "es": "Banner acompañante (obligatorio) — Peso"
+        "pt": "Banner companheiro (obrigatório) — No feed: proporção",
+        "en": "Companion banner (required) — In-feed: aspect ratio",
+        "es": "Banner acompañante (obligatorio) — En el feed: proporción"
        },
-       "100kb"
+       "1 x 1; 1,2 x 1; 1,91 x 1"
+      ],
+      [
+       {
+        "pt": "Banner companheiro (obrigatório) — No feed: peso máximo",
+        "en": "Companion banner (required) — In-feed: maximum file size",
+        "es": "Banner acompañante (obligatorio) — En el feed: peso máximo"
+       },
+       "75 MB"
+      ],
+      [
+       {
+        "pt": "Banner companheiro (obrigatório) — No feed: nome e logotipo",
+        "en": "Companion banner (required) — In-feed: name and logo",
+        "es": "Banner acompañante (obligatorio) — En el feed: nombre y logotipo"
+       },
+       {
+        "pt": "Não permitidos: incluir a marca e a mensagem principal na própria imagem",
+        "en": "Not allowed: include the brand and key message in the image itself",
+        "es": "No permitidos: incluir la marca y el mensaje principal en la propia imagen"
+       }
+      ],
+      [
+       {
+        "pt": "Banner companheiro (obrigatório) — No feed: call-to-action (CTA)",
+        "en": "Companion banner (required) — In-feed: call-to-action (CTA)",
+        "es": "Banner acompañante (obligatorio) — En el feed: call-to-action (CTA)"
+       },
+       {
+        "pt": "Padrão: “Saiba mais”",
+        "en": "Default: “Learn more”",
+        "es": "Predeterminado: “Más información”"
+       }
+      ],
+      [
+       {
+        "pt": "Banner companheiro (obrigatório) — No feed: tags de terceiros",
+        "en": "Companion banner (required) — In-feed: third-party tags",
+        "es": "Banner acompañante (obligatorio) — En el feed: etiquetas de terceros"
+       },
+       {
+        "pt": "Pixels de rastreamento 1x1 padrão hospedados por terceiros; sem JavaScript e sem tags de pesquisa/pixels DMP",
+        "en": "Standard third-party hosted 1x1 tracking pixels; no JavaScript, survey tags or DMP pixels",
+        "es": "Píxeles de seguimiento 1x1 estándar alojados por terceros; sin JavaScript ni etiquetas de encuesta/píxeles DMP"
+       }
+      ],
+      [
+       {
+        "pt": "Banner companheiro (obrigatório) — No feed: dispositivos",
+        "en": "Companion banner (required) — In-feed: devices",
+        "es": "Banner acompañante (obligatorio) — En el feed: dispositivos"
+       },
+       {
+        "pt": "Computador, celular e tablet",
+        "en": "Desktop, mobile and tablet",
+        "es": "Computadora, celular y tablet"
+       }
+      ],
+      [
+       {
+        "pt": "Banner companheiro (obrigatório) — Painel de líderes: formato do arquivo",
+        "en": "Companion banner (required) — Leaderboard: file format",
+        "es": "Banner acompañante (obligatorio) — Leaderboard: formato del archivo"
+       },
+       {
+        "pt": "JPG ou GIF",
+        "en": "JPG or GIF",
+        "es": "JPG o GIF"
+       }
+      ],
+      [
+       {
+        "pt": "Banner companheiro (obrigatório) — Painel de líderes: tamanho",
+        "en": "Companion banner (required) — Leaderboard: size",
+        "es": "Banner acompañante (obligatorio) — Leaderboard: tamaño"
+       },
+       "728 x 90"
+      ],
+      [
+       {
+        "pt": "Banner companheiro (obrigatório) — Painel de líderes: tipo de banner",
+        "en": "Companion banner (required) — Leaderboard: banner type",
+        "es": "Banner acompañante (obligatorio) — Leaderboard: tipo de banner"
+       },
+       {
+        "pt": "Somente estático",
+        "en": "Static only",
+        "es": "Solo estático"
+       }
+      ],
+      [
+       {
+        "pt": "Banner companheiro (obrigatório) — Painel de líderes: peso máximo",
+        "en": "Companion banner (required) — Leaderboard: maximum file size",
+        "es": "Banner acompañante (obligatorio) — Leaderboard: peso máximo"
+       },
+       "100 KB"
+      ],
+      [
+       {
+        "pt": "Banner companheiro (obrigatório) — Painel de líderes: áudio e vídeo",
+        "en": "Companion banner (required) — Leaderboard: audio and video",
+        "es": "Banner acompañante (obligatorio) — Leaderboard: audio y video"
+       },
+       {
+        "pt": "Não permitidos, nem após o clique",
+        "en": "Not allowed, even after click",
+        "es": "No permitidos, ni después del clic"
+       }
+      ],
+      [
+       {
+        "pt": "Banner companheiro (obrigatório) — Painel de líderes: tags de terceiros",
+        "en": "Companion banner (required) — Leaderboard: third-party tags",
+        "es": "Banner acompañante (obligatorio) — Leaderboard: etiquetas de terceros"
+       },
+       {
+        "pt": "Tags iFrame ou JavaScript; aceita comandos de clique e pixels 1x1",
+        "en": "iFrame or JavaScript tags; click commands and 1x1 pixels accepted",
+        "es": "Etiquetas iFrame o JavaScript; acepta comandos de clic y píxeles 1x1"
+       }
+      ],
+      [
+       {
+        "pt": "Banner companheiro (obrigatório) — Painel de líderes: dispositivos",
+        "en": "Companion banner (required) — Leaderboard: devices",
+        "es": "Banner acompañante (obligatorio) — Leaderboard: dispositivos"
+       },
+       {
+        "pt": "Apenas computador",
+        "en": "Desktop only",
+        "es": "Solo computadora"
+       }
+      ],
+      [
+       {
+        "pt": "Banner companheiro (obrigatório) — URL de clique",
+        "en": "Companion banner (required) — Click URL",
+        "es": "Banner acompañante (obligatorio) — URL de clic"
+       },
+       {
+        "pt": "Obrigatória, segura (HTTPS); não pode direcionar para mídias com reprodução automática de áudio",
+        "en": "Required, secure (HTTPS); must not lead to media with autoplay audio",
+        "es": "Obligatoria, segura (HTTPS); no puede dirigir a medios con reproducción automática de audio"
+       }
       ]
+     ],
+     "notes": [
+      {
+       "pt": "Fonte: Spotify Ads — Especificações para anúncios de display, consultado em 08/12/2026.",
+       "en": "Source: Spotify Ads — Display ad specs, accessed 12/08/2026.",
+       "es": "Fuente: Spotify Ads — Especificaciones para anuncios de display, consultado el 08/12/2026."
+      }
+     ],
+     "links": [
+      {
+       "label": {
+        "pt": "Mais informações (Spotify Ads)",
+        "en": "More information (Spotify Ads)",
+        "es": "Más información (Spotify Ads)"
+       },
+       "url": "https://ads.spotify.com/pt-BR/ad-specs/display-ad-specs/"
+      }
      ]
     },
     {
@@ -1911,273 +2076,9 @@
        }
       ]
      ]
-    },
-    {
-     "id": "spotify-display-feed-sax",
-     "name": {
-      "pt": "Display no feed",
-      "en": "In-feed display",
-      "es": "Display en el feed"
-     },
-     "intro": {
-      "pt": "Anúncio de display no feed do aplicativo, comprado de forma programática por meio de DSPs selecionadas.",
-      "en": "Display ad in the app feed, bought programmatically via selected DSPs.",
-      "es": "Anuncio de display en el feed de la aplicación, comprado de forma programática mediante DSPs seleccionadas."
-     },
-     "specs": [
-      [
-       {
-        "pt": "Formato do arquivo",
-        "en": "File format",
-        "es": "Formato del archivo"
-       },
-       {
-        "pt": "JPG ou PNG",
-        "en": "JPG or PNG",
-        "es": "JPG o PNG"
-       }
-      ],
-      [
-       {
-        "pt": "Tamanho",
-        "en": "Size",
-        "es": "Tamaño"
-       },
-       {
-        "pt": "300 x 250 ou maior",
-        "en": "300 x 250 or larger",
-        "es": "300 x 250 o mayor"
-       }
-      ],
-      [
-       {
-        "pt": "Proporção",
-        "en": "Aspect ratio",
-        "es": "Proporción"
-       },
-       "1 x 1; 1,2 x 1; 1,91 x 1"
-      ],
-      [
-       {
-        "pt": "Peso máximo",
-        "en": "Maximum file size",
-        "es": "Peso máximo"
-       },
-       "75 MB"
-      ],
-      [
-       {
-        "pt": "Nome do anunciante",
-        "en": "Advertiser name",
-        "es": "Nombre del anunciante"
-       },
-       {
-        "pt": "Não permitido: incluir o logotipo e a mensagem principal na própria imagem",
-        "en": "Not allowed: include the logo and key message in the image itself",
-        "es": "No permitido: incluir el logotipo y el mensaje principal en la propia imagen"
-       }
-      ],
-      [
-       {
-        "pt": "Logotipo",
-        "en": "Logo",
-        "es": "Logotipo"
-       },
-       {
-        "pt": "Não permitido",
-        "en": "Not allowed",
-        "es": "No permitido"
-       }
-      ],
-      [
-       {
-        "pt": "Call-to-action (CTA)",
-        "en": "Call-to-action (CTA)",
-        "es": "Call-to-action (CTA)"
-       },
-       {
-        "pt": "Padrão: “Saiba mais”",
-        "en": "Default: “Learn more”",
-        "es": "Predeterminado: “Más información”"
-       }
-      ],
-      [
-       {
-        "pt": "URL de clique",
-        "en": "Click URL",
-        "es": "URL de clic"
-       },
-       {
-        "pt": "Obrigatória; não pode direcionar para mídias com reprodução automática de áudio",
-        "en": "Required; must not lead to media with autoplay audio",
-        "es": "Obligatoria; no puede dirigir a medios con reproducción automática de audio"
-       }
-      ],
-      [
-       {
-        "pt": "Tags de terceiros",
-        "en": "Third-party tags",
-        "es": "Etiquetas de terceros"
-       },
-       {
-        "pt": "Pixels de rastreamento 1x1 padrão hospedados por terceiros; sem JavaScript e sem tags de pesquisa/pixels DMP",
-        "en": "Standard third-party hosted 1x1 tracking pixels; no JavaScript, survey tags or DMP pixels",
-        "es": "Píxeles de seguimiento 1x1 estándar alojados por terceros; sin JavaScript ni etiquetas de encuesta/píxeles DMP"
-       }
-      ],
-      [
-       {
-        "pt": "Dispositivos",
-        "en": "Devices",
-        "es": "Dispositivos"
-       },
-       {
-        "pt": "Computador, celular e tablet",
-        "en": "Desktop, mobile and tablet",
-        "es": "Computadora, celular y tablet"
-       }
-      ]
-     ],
-     "notes": [
-      {
-       "pt": "Fonte: Spotify Ads — Especificações para anúncios de display, consultado em 08/12/2026.",
-       "en": "Source: Spotify Ads — Display ad specs, accessed 12/08/2026.",
-       "es": "Fuente: Spotify Ads — Especificaciones para anuncios de display, consultado el 08/12/2026."
-      }
-     ],
-     "links": [
-      {
-       "label": {
-        "pt": "Mais informações (Spotify Ads)",
-        "en": "More information (Spotify Ads)",
-        "es": "Más información (Spotify Ads)"
-       },
-       "url": "https://ads.spotify.com/pt-BR/ad-specs/display-ad-specs/"
-      }
-     ]
-    },
-    {
-     "id": "spotify-display-leaderboard",
-     "name": {
-      "pt": "Display no painel de líderes",
-      "en": "Leaderboard display",
-      "es": "Display en el leaderboard"
-     },
-     "intro": {
-      "pt": "Única mensagem na tela por 30 segundos, clicável, exibida só com o app em primeiro plano. Apenas em computador.",
-      "en": "The only message on screen for 30 seconds, clickable, shown only while the app is in the foreground. Desktop only.",
-      "es": "Único mensaje en pantalla durante 30 segundos, clicable, mostrado solo con la aplicación en primer plano. Solo en computadora."
-     },
-     "specs": [
-      [
-       {
-        "pt": "Formato do arquivo",
-        "en": "File format",
-        "es": "Formato del archivo"
-       },
-       {
-        "pt": "JPG ou GIF",
-        "en": "JPG or GIF",
-        "es": "JPG o GIF"
-       }
-      ],
-      [
-       {
-        "pt": "Tamanho",
-        "en": "Size",
-        "es": "Tamaño"
-       },
-       "728 x 90"
-      ],
-      [
-       {
-        "pt": "Tipo de banner",
-        "en": "Banner type",
-        "es": "Tipo de banner"
-       },
-       {
-        "pt": "Somente estático",
-        "en": "Static only",
-        "es": "Solo estático"
-       }
-      ],
-      [
-       {
-        "pt": "Peso máximo",
-        "en": "Maximum file size",
-        "es": "Peso máximo"
-       },
-       "100 KB"
-      ],
-      [
-       {
-        "pt": "Áudio e vídeo",
-        "en": "Audio and video",
-        "es": "Audio y video"
-       },
-       {
-        "pt": "Não permitidos, nem após o clique",
-        "en": "Not allowed, even after click",
-        "es": "No permitidos, ni después del clic"
-       }
-      ],
-      [
-       {
-        "pt": "Tags de terceiros",
-        "en": "Third-party tags",
-        "es": "Etiquetas de terceros"
-       },
-       {
-        "pt": "Tags iFrame ou JavaScript; aceita comandos de clique e pixels 1x1",
-        "en": "iFrame or JavaScript tags; click commands and 1x1 pixels accepted",
-        "es": "Etiquetas iFrame o JavaScript; acepta comandos de clic y píxeles 1x1"
-       }
-      ],
-      [
-       {
-        "pt": "URL de clique",
-        "en": "Click URL",
-        "es": "URL de clic"
-       },
-       {
-        "pt": "Segura (HTTPS)",
-        "en": "Secure (HTTPS)",
-        "es": "Segura (HTTPS)"
-       }
-      ],
-      [
-       {
-        "pt": "Dispositivos",
-        "en": "Devices",
-        "es": "Dispositivos"
-       },
-       {
-        "pt": "Apenas computador",
-        "en": "Desktop only",
-        "es": "Solo computadora"
-       }
-      ]
-     ],
-     "notes": [
-      {
-       "pt": "Fonte: Spotify Ads — Especificações para anúncios de display, consultado em 08/12/2026.",
-       "en": "Source: Spotify Ads — Display ad specs, accessed 12/08/2026.",
-       "es": "Fuente: Spotify Ads — Especificaciones para anuncios de display, consultado el 08/12/2026."
-      }
-     ],
-     "links": [
-      {
-       "label": {
-        "pt": "Mais informações (Spotify Ads)",
-        "en": "More information (Spotify Ads)",
-        "es": "Más información (Spotify Ads)"
-       },
-       "url": "https://ads.spotify.com/pt-BR/ad-specs/display-ad-specs/"
-      }
-     ]
     }
    ],
-   "version": "1.3",
+   "version": "1.4",
    "updated": "2026-12-08",
    "active": true,
    "log": [
@@ -2200,6 +2101,11 @@
      "date": "2026-12-08",
      "version": "1.3",
      "note": "Formatos de display renomeados para Display no feed e Display no painel de líderes"
+    },
+    {
+     "date": "2026-12-08",
+     "version": "1.4",
+     "note": "Especificações de display incorporadas ao banner companheiro de Áudio + banner companheiro (no feed ou no painel de líderes, somente estático); formatos de display separados removidos"
     }
    ]
   },
