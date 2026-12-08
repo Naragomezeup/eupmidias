@@ -2194,7 +2194,7 @@
     {
      "date": "2026-12-08",
      "version": "1.2",
-     "note": "Novos formatos de display: Display no feed (Ad Exchange) e Display painel de líderes 728x90 (Ad Exchange, somente banner estático), conforme página de especificações do Spotify Ads"
+     "note": "Novos formatos de display: Display no feed e Display no painel de líderes (somente banner estático), conforme página de especificações do Spotify Ads"
     },
     {
      "date": "2026-12-08",
