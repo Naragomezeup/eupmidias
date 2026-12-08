@@ -1763,11 +1763,11 @@
     "es": "Spotify y Plataformas de Audio"
    },
    "tagline": {
-    "pt": "Áudio com banner companheiro obrigatório e vídeo",
-    "en": "Audio with required companion banner, and video",
-    "es": "Audio con banner acompañante obligatorio y video"
+    "pt": "Áudio com banner companheiro obrigatório, vídeo e display",
+    "en": "Audio with required companion banner, video and display",
+    "es": "Audio con banner acompañante obligatorio, video y display"
    },
-   "keywords": "spotify deezer plataformas de audio streaming de audio spotify ads",
+   "keywords": "spotify deezer plataformas de audio streaming de audio spotify ads display feed leaderboard ad exchange",
    "source": {
     "pt": "Apresentação master E/UP — Especificações Técnicas (12/11/2026), p. 17",
     "en": "E/UP master deck — Technical Specifications (12/11/2026), p. 17",
@@ -1911,10 +1911,274 @@
        }
       ]
      ]
+    },
+    {
+     "id": "spotify-display-feed-sax",
+     "name": {
+      "pt": "Display no feed (Ad Exchange)",
+      "en": "In-feed display (Ad Exchange)",
+      "es": "Display en el feed (Ad Exchange)"
+     },
+     "intro": {
+      "pt": "Anúncio de display no feed comprado de forma programática pelo Spotify Ad Exchange, por meio de DSPs selecionadas.",
+      "en": "In-feed display ad bought programmatically through Spotify Ad Exchange, via selected DSPs.",
+      "es": "Anuncio de display en el feed comprado de forma programática por Spotify Ad Exchange, mediante DSPs seleccionadas."
+     },
+     "specs": [
+      [
+       {
+        "pt": "Formato do arquivo",
+        "en": "File format",
+        "es": "Formato del archivo"
+       },
+       {
+        "pt": "JPG ou PNG",
+        "en": "JPG or PNG",
+        "es": "JPG o PNG"
+       }
+      ],
+      [
+       {
+        "pt": "Tamanho",
+        "en": "Size",
+        "es": "Tamaño"
+       },
+       {
+        "pt": "300 x 250 ou maior",
+        "en": "300 x 250 or larger",
+        "es": "300 x 250 o mayor"
+       }
+      ],
+      [
+       {
+        "pt": "Proporção",
+        "en": "Aspect ratio",
+        "es": "Proporción"
+       },
+       "1 x 1; 1,2 x 1; 1,91 x 1"
+      ],
+      [
+       {
+        "pt": "Peso máximo",
+        "en": "Maximum file size",
+        "es": "Peso máximo"
+       },
+       "75 MB"
+      ],
+      [
+       {
+        "pt": "Nome do anunciante",
+        "en": "Advertiser name",
+        "es": "Nombre del anunciante"
+       },
+       {
+        "pt": "Não permitido: incluir o logotipo e a mensagem principal na própria imagem",
+        "en": "Not allowed: include the logo and key message in the image itself",
+        "es": "No permitido: incluir el logotipo y el mensaje principal en la propia imagen"
+       }
+      ],
+      [
+       {
+        "pt": "Logotipo",
+        "en": "Logo",
+        "es": "Logotipo"
+       },
+       {
+        "pt": "Não permitido",
+        "en": "Not allowed",
+        "es": "No permitido"
+       }
+      ],
+      [
+       {
+        "pt": "Call-to-action (CTA)",
+        "en": "Call-to-action (CTA)",
+        "es": "Call-to-action (CTA)"
+       },
+       {
+        "pt": "Padrão: “Saiba mais”",
+        "en": "Default: “Learn more”",
+        "es": "Predeterminado: “Más información”"
+       }
+      ],
+      [
+       {
+        "pt": "URL de clique",
+        "en": "Click URL",
+        "es": "URL de clic"
+       },
+       {
+        "pt": "Obrigatória; não pode direcionar para mídias com reprodução automática de áudio",
+        "en": "Required; must not lead to media with autoplay audio",
+        "es": "Obligatoria; no puede dirigir a medios con reproducción automática de audio"
+       }
+      ],
+      [
+       {
+        "pt": "Tags de terceiros",
+        "en": "Third-party tags",
+        "es": "Etiquetas de terceros"
+       },
+       {
+        "pt": "Pixels de rastreamento 1x1 padrão hospedados por terceiros; sem JavaScript e sem tags de pesquisa/pixels DMP",
+        "en": "Standard third-party hosted 1x1 tracking pixels; no JavaScript, survey tags or DMP pixels",
+        "es": "Píxeles de seguimiento 1x1 estándar alojados por terceros; sin JavaScript ni etiquetas de encuesta/píxeles DMP"
+       }
+      ],
+      [
+       {
+        "pt": "Dispositivos",
+        "en": "Devices",
+        "es": "Dispositivos"
+       },
+       {
+        "pt": "Computador, celular e tablet",
+        "en": "Desktop, mobile and tablet",
+        "es": "Computadora, celular y tablet"
+       }
+      ]
+     ],
+     "notes": [
+      {
+       "pt": "Fonte: Spotify Ads — Especificações para anúncios de display, consultado em 08/12/2026.",
+       "en": "Source: Spotify Ads — Display ad specs, accessed 12/08/2026.",
+       "es": "Fuente: Spotify Ads — Especificaciones para anuncios de display, consultado el 08/12/2026."
+      }
+     ],
+     "links": [
+      {
+       "label": {
+        "pt": "Mais informações (Spotify Ads)",
+        "en": "More information (Spotify Ads)",
+        "es": "Más información (Spotify Ads)"
+       },
+       "url": "https://ads.spotify.com/pt-BR/ad-specs/display-ad-specs/"
+      }
+     ]
+    },
+    {
+     "id": "spotify-display-leaderboard",
+     "name": {
+      "pt": "Display painel de líderes 728x90 (Ad Exchange)",
+      "en": "Leaderboard display 728x90 (Ad Exchange)",
+      "es": "Display leaderboard 728x90 (Ad Exchange)"
+     },
+     "intro": {
+      "pt": "Única mensagem na tela por 30 segundos, clicável, exibida só com o app em primeiro plano. Exclusivo do Spotify Ad Exchange, apenas em computador.",
+      "en": "The only message on screen for 30 seconds, clickable, shown only while the app is in the foreground. Exclusive to Spotify Ad Exchange, desktop only.",
+      "es": "Único mensaje en pantalla durante 30 segundos, clicable, mostrado solo con la aplicación en primer plano. Exclusivo de Spotify Ad Exchange, solo en computadora."
+     },
+     "specs": [
+      [
+       {
+        "pt": "Formato do arquivo",
+        "en": "File format",
+        "es": "Formato del archivo"
+       },
+       {
+        "pt": "JPG ou GIF",
+        "en": "JPG or GIF",
+        "es": "JPG o GIF"
+       }
+      ],
+      [
+       {
+        "pt": "Tamanho",
+        "en": "Size",
+        "es": "Tamaño"
+       },
+       "728 x 90"
+      ],
+      [
+       {
+        "pt": "Tipo de banner",
+        "en": "Banner type",
+        "es": "Tipo de banner"
+       },
+       {
+        "pt": "Somente estático",
+        "en": "Static only",
+        "es": "Solo estático"
+       }
+      ],
+      [
+       {
+        "pt": "Peso máximo",
+        "en": "Maximum file size",
+        "es": "Peso máximo"
+       },
+       "100 KB"
+      ],
+      [
+       {
+        "pt": "Áudio e vídeo",
+        "en": "Audio and video",
+        "es": "Audio y video"
+       },
+       {
+        "pt": "Não permitidos, nem após o clique",
+        "en": "Not allowed, even after click",
+        "es": "No permitidos, ni después del clic"
+       }
+      ],
+      [
+       {
+        "pt": "Tags de terceiros",
+        "en": "Third-party tags",
+        "es": "Etiquetas de terceros"
+       },
+       {
+        "pt": "Tags iFrame ou JavaScript; aceita comandos de clique e pixels 1x1",
+        "en": "iFrame or JavaScript tags; click commands and 1x1 pixels accepted",
+        "es": "Etiquetas iFrame o JavaScript; acepta comandos de clic y píxeles 1x1"
+       }
+      ],
+      [
+       {
+        "pt": "URL de clique",
+        "en": "Click URL",
+        "es": "URL de clic"
+       },
+       {
+        "pt": "Segura (HTTPS)",
+        "en": "Secure (HTTPS)",
+        "es": "Segura (HTTPS)"
+       }
+      ],
+      [
+       {
+        "pt": "Dispositivos",
+        "en": "Devices",
+        "es": "Dispositivos"
+       },
+       {
+        "pt": "Apenas computador",
+        "en": "Desktop only",
+        "es": "Solo computadora"
+       }
+      ]
+     ],
+     "notes": [
+      {
+       "pt": "Fonte: Spotify Ads — Especificações para anúncios de display, consultado em 08/12/2026.",
+       "en": "Source: Spotify Ads — Display ad specs, accessed 12/08/2026.",
+       "es": "Fuente: Spotify Ads — Especificaciones para anuncios de display, consultado el 08/12/2026."
+      }
+     ],
+     "links": [
+      {
+       "label": {
+        "pt": "Mais informações (Spotify Ads)",
+        "en": "More information (Spotify Ads)",
+        "es": "Más información (Spotify Ads)"
+       },
+       "url": "https://ads.spotify.com/pt-BR/ad-specs/display-ad-specs/"
+      }
+     ]
     }
    ],
-   "version": "1.1",
-   "updated": "2026-11-18",
+   "version": "1.2",
+   "updated": "2026-12-08",
    "active": true,
    "log": [
     {
@@ -1926,6 +2190,11 @@
      "date": "2026-11-18",
      "version": "1.1",
      "note": "Áudio e banner companheiro unificados em uma única peça; banner companheiro obrigatório (confirmado pela E/UP)"
+    },
+    {
+     "date": "2026-12-08",
+     "version": "1.2",
+     "note": "Novos formatos de display: Display no feed (Ad Exchange) e Display painel de líderes 728x90 (Ad Exchange, somente banner estático), conforme página de especificações do Spotify Ads"
     }
    ]
   },
